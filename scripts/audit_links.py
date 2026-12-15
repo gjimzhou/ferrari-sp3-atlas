@@ -2,7 +2,7 @@
 """Audit canonical source URLs without treating common anti-bot responses as link rot."""
 import argparse
 import json
-import socket
+from http.client import HTTPException
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -16,27 +16,21 @@ BROKEN = {404, 410}
 
 def probe(source, timeout):
     url = source["url"]
-    request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            status = response.getcode()
-    except urllib.error.HTTPError as exc:
-        status = exc.code
-        if status in {405, 501}:
-            fallback = urllib.request.Request(
-                url,
-                method="GET",
-                headers={"User-Agent": USER_AGENT, "Range": "bytes=0-0"},
-            )
-            try:
-                with urllib.request.urlopen(fallback, timeout=timeout) as response:
-                    status = response.getcode()
-            except urllib.error.HTTPError as fallback_exc:
-                status = fallback_exc.code
-            except (urllib.error.URLError, socket.timeout) as fallback_exc:
-                return {**source, "state": "error", "error": str(fallback_exc)}
-    except (urllib.error.URLError, socket.timeout) as exc:
-        return {**source, "state": "error", "error": str(exc)}
+    # Some publishers return 404 or disconnect on HEAD even for working pages.
+    for method in ("HEAD", "GET"):
+        request = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT})
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                status = response.getcode()
+        except urllib.error.HTTPError as exc:
+            status = exc.code
+            exc.close()
+        except (OSError, HTTPException) as exc:
+            if method == "HEAD":
+                continue
+            return {**source, "state": "error", "error": str(exc)}
+        if status not in BROKEN | {405, 501}:
+            break
 
     if status in BROKEN:
         state = "broken"

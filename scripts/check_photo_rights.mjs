@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {validate} from '../assets/js/core.js';
-import {mediaOf,art,firstPhotoIndex} from '../assets/js/media.js';
+import {mediaOf,art,firstPhotoIndex,unavailable,bindImages} from '../assets/js/media.js';
 
 globalThis.window={};
 const registry=JSON.parse(readFileSync(new URL('../data/registry.json',import.meta.url)));
@@ -35,3 +35,14 @@ assert.equal(firstPhotoIndex(mixed),1,'Open the first image while retaining sour
 assert.equal(firstPhotoIndex({...record,photos:[photo]}),0,'Source-only gallery still opens its source');
 assert.equal(firstPhotoIndex({...record,photos:[]}),0,'Empty gallery has a safe initial index');
 assert.equal(firstPhotoIndex({...record,photos:[image,photo]}),0,'Image-first gallery remains unchanged');
+
+const gate={complete:true,naturalWidth:2048,naturalHeight:2080,src:'https://exclusivecarregistry.com/images/gallery/car/full/950730'};
+assert.ok(unavailable(gate));
+assert.ok(!unavailable({...gate,src:image.url}));
+assert.ok(!unavailable({...gate,complete:false}));
+assert.ok(!unavailable({...gate,naturalWidth:400,naturalHeight:225}));
+const card={...gate,parentElement:{},closest:()=>({dataset:{id:record.id}}),
+ getAttribute:()=>gate.src,set src(value){this.current=value;this.naturalWidth=400;},
+ get src(){return this.current||gate.src;}};
+bindImages({querySelectorAll:()=>[card]},[{...record,photos:[{...image,url:gate.src},photo,image]}]);
+assert.equal(card.src,image.url,'Cached login graphic falls back to the next displayable photo');

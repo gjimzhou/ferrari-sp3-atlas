@@ -196,11 +196,7 @@
     "notes": "Only the public location and profile identity are reproduced. Login-gated VIN, plaque, ownership, and build fields are not copied.",
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
-      "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)"
+      "Public profile preview (low resolution)"
     ],
     "credits": [
       "ECR public preview; rights belong to the original photographer; photographer credit is listed on the source page",
@@ -214,11 +210,7 @@
     "notes": "Only the public location and profile identity are reproduced. Login-gated VIN, plaque, ownership, and build fields are not copied.",
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
-      "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)"
+      "Public profile preview (low resolution)"
     ],
     "credits": [
       "ECR public preview; rights belong to the original photographer; photographer credit is listed on the source page",
@@ -232,11 +224,7 @@
     "notes": "Only the public location and profile identity are reproduced. Login-gated VIN, plaque, ownership, and build fields are not copied.",
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
-      "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)"
+      "Public profile preview (low resolution)"
     ],
     "credits": [
       "ECR public preview; rights belong to the original photographer; photographer credit is listed on the source page",
@@ -251,7 +239,6 @@
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
       "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
       "Public preview thumbnail (low resolution)",
       "Public preview thumbnail (low resolution)",
       "Public preview thumbnail (low resolution)"
@@ -443,11 +430,7 @@
     "notes": "ECR publicly lists the car as a 2024 Blu Le Mans over Rosso Alcantara. Its page labels the transmission 'Manual', which conflicts with the Daytona SP3's seven-speed DCT; the Atlas treats that field as an ECR data error rather than a unique mechanical specification.",
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
-      "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)"
+      "Public profile preview (low resolution)"
     ],
     "credits": [
       "ECR public preview; rights belong to the original photographer; photographer credit is listed on the source page",
@@ -487,9 +470,7 @@
     "notes": "ECR labels this profile as a 2022 pre-production Daytona SP3. It should not automatically be counted among the 599 customer allocations; the Atlas keeps it as a separate research/test-vehicle record.",
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
-      "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
+      "Public profile preview (low resolution)",
       "Public preview thumbnail (low resolution)",
       "Public preview thumbnail (low resolution)"
     ],
@@ -523,11 +504,7 @@
     "notes": "Only the public location and profile identity are reproduced. Login-gated VIN, plaque, ownership, and build fields are not copied.",
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
-      "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)"
+      "Public profile preview (low resolution)"
     ],
     "credits": [
       "ECR public preview; rights belong to the original photographer; photographer credit is listed on the source page",
@@ -559,11 +536,7 @@
     "notes": "Only the public location and profile identity are reproduced. Login-gated VIN, plaque, ownership, and build fields are not copied.",
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
-      "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)"
+      "Public profile preview (low resolution)"
     ],
     "credits": [
       "ECR public preview; rights belong to the original photographer; photographer credit is listed on the source page",
@@ -595,11 +568,7 @@
     "notes": "Only the public location and profile identity are reproduced. Login-gated VIN, plaque, ownership, and build fields are not copied.",
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
-      "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)",
-      "Public preview thumbnail (low resolution)"
+      "Public profile preview (low resolution)"
     ],
     "credits": [
       "ECR public preview; rights belong to the original photographer; photographer credit is listed on the source page",
@@ -720,7 +689,6 @@
     "review_status": "2026-09-21 — Public page and preview images rechecked; legacy exact specification was not revalidated and login-gated fields were not accessed.",
     "photo_captions": [
       "Public profile hero image",
-      "Public preview thumbnail (low resolution)",
       "Public preview thumbnail (low resolution)",
       "Public preview thumbnail (low resolution)",
       "Public preview thumbnail (low resolution)",
@@ -1179,7 +1147,12 @@
       "Model documentation",
       "Broad Arrow Las Vegas display — rear view in the auction room",
       "Broad Arrow Las Vegas display — front quarter and Mustard cabin",
-      "Las Vegas display — side profile beside the conservatory windows"
+      "Las Vegas display — side profile beside the conservatory windows",
+      "Las Vegas 2026 — Mustard headrests and seat backs",
+      "Las Vegas 2026 — Front quarter with the open cockpit",
+      "Las Vegas 2026 — Head-on view of the green bodywork",
+      "Las Vegas 2026 — Rear quarter and sculpted haunches",
+      "Las Vegas 2026 — Seat and centre console detail"
     ]
   },
   "SP3-286921": {
@@ -1248,14 +1221,20 @@
       "Manufacturer identification plate",
       "Racing Driver Set and Yellow Book",
       "Villa d’Este 2026 auction display — front quarter",
-      "Villa d’Este 2026 auction display — rear and carbon diffuser"
+      "Villa d’Este 2026 auction display — rear and carbon diffuser",
+      "Villa d’Este 2026 — Rear quarter and horizontal tail slats",
+      "Villa d’Este 2026 — Low front quarter at the auction preview",
+      "Villa d’Este 2026 — Rear deck and twin exhaust outlets",
+      "Villa d’Este 2026 — Front quarter and black roof panel",
+      "Villa d’Este 2026 — Head-on view of the bonnet vents"
     ]
   },
   "SP3-316681-CAVALLINO-PB": {
     "photo_captions": [
       "Palm Beach Cavallino 2026 — green No. 23 side profile",
       "Palm Beach Cavallino 2026 — No. 23 with door and rear cover raised",
-      "Palm Beach Cavallino 2026 — Open engine cover viewed from behind"
+      "Palm Beach Cavallino 2026 — Open engine cover viewed from behind",
+      "Palm Beach Cavallino 2026 — No. 23 head-on with both doors raised"
     ]
   },
   "SP3-311303-CAVALLINO-PB": {
@@ -1264,6 +1243,11 @@
       "Palm Beach Cavallino 2026 — No. 88 front quarter and two-tone body",
       "Palm Beach Cavallino 2026 — No. 88 black rear bodywork",
       "Palm Beach Cavallino 2026 — Side profile showing the red-to-black body and door roundel"
+    ]
+  },
+  "ECR-142798": {
+    "photo_captions": [
+      "Public profile preview (low resolution)"
     ]
   }
 }

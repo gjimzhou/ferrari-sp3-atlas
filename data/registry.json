@@ -1309,6 +1309,36 @@
         "source_url": "https://www.flickr.com/photos/baggys_world/55271439641",
         "caption": "Villa d’Este 2026 auction display — rear and carbon diffuser",
         "credit": "Mr Baggy / baggys_world / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55325025606_545033ff38_b.jpg",
+        "source_url": "https://www.flickr.com/photos/fotobyst/55325025606",
+        "caption": "Villa d’Este 2026 — Rear quarter and horizontal tail slats",
+        "credit": "Samuele Trevisanello / FotoByST / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55325025591_bfba65a8d5_b.jpg",
+        "source_url": "https://www.flickr.com/photos/fotobyst/55325025591",
+        "caption": "Villa d’Este 2026 — Low front quarter at the auction preview",
+        "credit": "Samuele Trevisanello / FotoByST / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55325183618_0f568b8cd8_b.jpg",
+        "source_url": "https://www.flickr.com/photos/fotobyst/55325183618",
+        "caption": "Villa d’Este 2026 — Rear deck and twin exhaust outlets",
+        "credit": "Samuele Trevisanello / FotoByST / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55325436765_ff2284024b_b.jpg",
+        "source_url": "https://www.flickr.com/photos/fotobyst/55325436765",
+        "caption": "Villa d’Este 2026 — Front quarter and black roof panel",
+        "credit": "Samuele Trevisanello / FotoByST / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55271439681_dc0b090608_b.jpg",
+        "source_url": "https://www.flickr.com/photos/baggys_world/55271439681",
+        "caption": "Villa d’Este 2026 — Head-on view of the bonnet vents",
+        "credit": "Mr Baggy / baggys_world / Flickr"
       }
     ],
     "sources": [
@@ -1318,7 +1348,12 @@
       "SRC-F5A48801",
       "SRC-F148E21F",
       "SRC-C9319B9C",
-      "SRC-ACB43F7B"
+      "SRC-ACB43F7B",
+      "SRC-2361D11C",
+      "SRC-FCCE2C79",
+      "SRC-7CAF7CC5",
+      "SRC-7BABC91B",
+      "SRC-D24433CD"
     ],
     "review_status": "2026-10-23 — 51 distinct auction detail photographs added after visual comparison; windshield VIN plate confirms the existing VIN.",
     "record_kind": "profile",
@@ -1888,34 +1923,10 @@
     "notes": "Only public location and profile identity are reproduced. Gated build data are not copied.",
     "photos": [
       {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/full/950730",
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_118417.jpg",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/118417",
-        "caption": "公开车档主图",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/950731",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/118417",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/950732",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/118417",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/950733",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/118417",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/950734",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/118417",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
       }
     ],
     "sources": [
@@ -1953,34 +1964,10 @@
     "notes": "Only public location and profile identity are reproduced. Gated build data are not copied.",
     "photos": [
       {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/full/591169",
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_79530.jpg",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/79530",
-        "caption": "公开车档主图",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/591170",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/79530",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/591171",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/79530",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/591172",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/79530",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/591173",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/79530",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
       }
     ],
     "sources": [
@@ -2018,34 +2005,10 @@
     "notes": "Only public location and profile identity are reproduced. Gated build data are not copied.",
     "photos": [
       {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/full/543920",
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_75890.jpg",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75890",
-        "caption": "公开车档主图",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/543921",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75890",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/543922",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75890",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/543923",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75890",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/543924",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75890",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
       }
     ],
     "sources": [
@@ -2096,12 +2059,6 @@
       },
       {
         "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/1299831",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/91676",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/1299838",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/91676",
         "caption": "公开预览缩略图（低分辨率）",
         "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
@@ -3914,34 +3871,10 @@
     "notes": "ECR publicly lists the car as 2024 Blu Le Mans over Rosso Alcantara. Its page labels the transmission 'Manual', which conflicts with the Daytona SP3's seven-speed DCT; this database treats that field as an ECR data error rather than a unique mechanical specification.",
     "photos": [
       {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/full/575944",
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_78501.jpg",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/78501",
-        "caption": "公开车档主图",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/575945",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/78501",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/575946",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/78501",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/575947",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/78501",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/575948",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/78501",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
       }
     ],
     "sources": [
@@ -4140,22 +4073,10 @@
     "notes": "ECR labels this profile as a 2022 pre-production Daytona SP3. It should not automatically be counted among the 599 customer allocations; it is retained as a separate research/test-vehicle record.",
     "photos": [
       {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/full/788481",
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_100373.jpg",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/100373",
-        "caption": "公开车档主图",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/788482",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/100373",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/788483",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/100373",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
       },
       {
         "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/777827",
@@ -4270,34 +4191,10 @@
     "notes": "Independent ECR profile. Public fields are reproduced; member-only VIN, plaque and ownership fields are not copied.",
     "photos": [
       {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/full/683123",
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_75106.jpg",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75106",
-        "caption": "公开车档主图",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/566001",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75106",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/683124",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75106",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/566002",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75106",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/566003",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/75106",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
       }
     ],
     "sources": [
@@ -4400,34 +4297,10 @@
     "notes": "Independent ECR profile. Public fields are reproduced; member-only VIN, plaque and ownership fields are not copied.",
     "photos": [
       {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/full/788341",
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_52122.jpg",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/52122",
-        "caption": "公开车档主图",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/788342",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/52122",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/788343",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/52122",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/788344",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/52122",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/788345",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/52122",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
       }
     ],
     "sources": [
@@ -4530,34 +4403,10 @@
     "notes": "Independent ECR profile. Public fields are reproduced; member-only VIN, plaque and ownership fields are not copied.",
     "photos": [
       {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/full/524863",
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_74185.jpg",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/74185",
-        "caption": "公开车档主图",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/524864",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/74185",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/524865",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/74185",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/524866",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/74185",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/524867",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/74185",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
       }
     ],
     "sources": [
@@ -5004,12 +4853,6 @@
       },
       {
         "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/1605626",
-        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/127142",
-        "caption": "公开预览缩略图（低分辨率）",
-        "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
-      },
-      {
-        "url": "https://exclusivecarregistry.com/images/gallery/car/thumb/1384835",
         "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/127142",
         "caption": "公开预览缩略图（低分辨率）",
         "credit": "ECR 公开预览；版权归原摄影者，摄影署名见来源页"
@@ -11221,7 +11064,8 @@
       "SRC-AA54D183",
       "SRC-A5700A69",
       "SRC-A5A7A6DF",
-      "SRC-245F78DF"
+      "SRC-245F78DF",
+      "SRC-29134920"
     ],
     "review_status": "2026-09-22 — Chassis 311303 and exterior presentation reviewed from the Palm Beach Cavallino Classic concours list; retained as an event-backed lead pending an independent per-car source.",
     "record_kind": "lead",
@@ -11348,6 +11192,12 @@
         "source_url": "https://www.flickr.com/photos/136435491@N07/55235567510",
         "caption": "Palm Beach Cavallino 2026 — Open engine cover viewed from behind",
         "credit": "Bryan S / Bschatz2 / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55235567475_e0542fa58d_b.jpg",
+        "source_url": "https://www.flickr.com/photos/136435491@N07/55235567475",
+        "caption": "Palm Beach Cavallino 2026 — No. 23 head-on with both doors raised",
+        "credit": "Bryan S / Bschatz2 / Flickr"
       }
     ],
     "sources": [
@@ -11355,7 +11205,9 @@
       "SRC-AA54D183",
       "SRC-DC2F04D7",
       "SRC-69E2F121",
-      "SRC-CFC1E8EF"
+      "SRC-CFC1E8EF",
+      "SRC-A67C06E4",
+      "SRC-63643795"
     ],
     "review_status": "2026-09-23 — Chassis 316681 cross-checked against public complete VIN ZFF05UMA6S0316681; event identity retained as a lead pending richer per-car documentation.",
     "record_kind": "lead",
@@ -14961,6 +14813,36 @@
         "source_url": "https://www.flickr.com/photos/136533511@N06/55609645710",
         "caption": "Las Vegas display — side profile beside the conservatory windows",
         "credit": "J.C. / ECOLEJ8 / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55631057051_a4e8628b81_b.jpg",
+        "source_url": "https://www.flickr.com/photos/hunterfrimphotography/55631057051",
+        "caption": "Las Vegas 2026 — Mustard headrests and seat backs",
+        "credit": "Hunter J. G. Frim Photography / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55631056971_0558455eff_b.jpg",
+        "source_url": "https://www.flickr.com/photos/hunterfrimphotography/55631056971",
+        "caption": "Las Vegas 2026 — Front quarter with the open cockpit",
+        "credit": "Hunter J. G. Frim Photography / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55630059302_095178be47_b.jpg",
+        "source_url": "https://www.flickr.com/photos/hunterfrimphotography/55630059302",
+        "caption": "Las Vegas 2026 — Head-on view of the green bodywork",
+        "credit": "Hunter J. G. Frim Photography / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55631190033_d535ea6186_b.jpg",
+        "source_url": "https://www.flickr.com/photos/hunterfrimphotography/55631190033",
+        "caption": "Las Vegas 2026 — Rear quarter and sculpted haunches",
+        "credit": "Hunter J. G. Frim Photography / Flickr"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55631190038_f92f489c8b_b.jpg",
+        "source_url": "https://www.flickr.com/photos/hunterfrimphotography/55631190038",
+        "caption": "Las Vegas 2026 — Seat and centre console detail",
+        "credit": "Hunter J. G. Frim Photography / Flickr"
       }
     ],
     "sources": [
@@ -14968,7 +14850,12 @@
       "SRC-EB17B3CB",
       "SRC-AEF2FB23",
       "SRC-69189406",
-      "SRC-1A8C4844"
+      "SRC-1A8C4844",
+      "SRC-F294EA2D",
+      "SRC-F88BBFF6",
+      "SRC-F2C65431",
+      "SRC-0CAFBE02",
+      "SRC-F372A759"
     ],
     "review_status": "2026-11-03 — Official Broad Arrow results release confirms Lot 186 sold for USD 18,540,000 including buyer’s premium.",
     "record_kind": "profile",
@@ -16350,13 +16237,20 @@
     "wheels": "Not publicly documented",
     "calipers": "Not publicly documented",
     "mileage": "Not public",
-    "status": "Public text-only configuration lead",
+    "status": "Public configuration lead with profile preview",
     "sale": "Not publicly offered",
     "program": "Tailor Made, according to ECR",
     "options": [],
     "timeline": [],
-    "notes": "ECR describes a tribute to the 250 GT SWB Competizione at the 1961 24 Hours of Le Mans and mentions a matching 812 Competizione. The specification and collection association remain attributed claims; no owner name, VIN, year, exact colour or customer-allocation link is established. Public image endpoints return login placeholders, so no photographs are added.",
-    "photos": [],
+    "notes": "ECR describes a tribute to the 250 GT SWB Competizione at the 1961 24 Hours of Le Mans and mentions a matching 812 Competizione. The specification and collection association remain attributed claims; no owner name, VIN, year, exact colour or customer-allocation link is established.",
+    "photos": [
+      {
+        "url": "https://exclusivecarregistry.com/images/cars/preview/thumb_142798.jpg",
+        "source_url": "https://exclusivecarregistry.com/details/ferrari/daytona-sp3/142798",
+        "caption": "公开车档预览（低分辨率）",
+        "credit": "Exclusive Car Registry / ECR — public preview"
+      }
+    ],
     "sources": [
       "SRC-3F373009"
     ],
@@ -16364,7 +16258,7 @@
     "record_kind": "lead",
     "owner_public": false,
     "sort_weight": 69,
-    "accessed": "2026-10-23"
+    "accessed": "2026-12-15"
   },
   {
     "id": "SP3-303674-SWEDEN",
