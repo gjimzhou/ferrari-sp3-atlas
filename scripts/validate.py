@@ -142,6 +142,13 @@ for r in registry:
         assert 'Original 599' not in r['edition']
 
 assert len(vins) == len(set(vins)), 'Duplicate VIN'
+for record in registry:
+    linked = {source_by_id[key]['url'] for key in record['sources']}
+    for photo in record['photos']:
+        assert photo['source_url'] in linked, (
+            record['id'], 'Photo source missing from record catalog', photo['source_url']
+        )
+
 referenced_source_ids = {source_id for record in registry for source_id in record['sources']}
 assert referenced_source_ids == set(source_by_id), 'Source catalog contains missing or orphan entries'
 

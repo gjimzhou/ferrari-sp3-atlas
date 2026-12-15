@@ -12,6 +12,23 @@ export function mediaOf(r){
 }
 export function art(r){const src=mediaOf(r).map(photo=>safeURL(photo.url,true)).find(Boolean)||'';const placeholder=`<div class="placeholder photo-fallback" style="--swatch:${swatches[r.color]||'#343842'}"></div>`;return src?`<img loading="lazy" src="${esc(src)}" alt="${esc(r.title)}">${placeholder}`:placeholder.replace(' photo-fallback','');}
 export function firstPhotoIndex(r){return Math.max(0,mediaOf(r).findIndex(photo=>safeURL(photo.url,true)));}
+// ECR sometimes serves its 2048 × 2080 login graphic with HTTP 200.
+export function unavailable(img){
+ return img.complete&&(!img.naturalWidth||(
+  img.naturalWidth===2048&&img.naturalHeight===2080&&
+  img.src.startsWith('https://exclusivecarregistry.com/images/gallery/car/')
+ ));
+}
+function watchImage(img,failed){
+ if(img.complete){if(unavailable(img))failed();return;}
+ function settled(event){
+  img.removeEventListener('error',settled);
+  img.removeEventListener('load',settled);
+  if(event.type==='error'||unavailable(img))failed();
+ }
+ img.addEventListener('error',settled);
+ img.addEventListener('load',settled);
+}
 export function bindGalleryImages(parent,source){
  parent.querySelectorAll('img').forEach(img=>{
   const failed=()=>{
@@ -23,8 +40,25 @@ export function bindGalleryImages(parent,source){
     img.replaceWith(link);
    }else img.replaceWith(document.createTextNode('↗'));
   };
-  img.addEventListener('error',failed,{once:true});
-  if(img.complete&&!img.naturalWidth)failed();
+  watchImage(img,failed);
  });
 }
-export function bindImages(parent){parent.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.parentElement.classList.add('broken');},{once:true}));}
+export function bindImages(parent,records=[]){
+ parent.querySelectorAll('.cardphoto img').forEach(img=>{
+  let alternatives;
+  function failed(){
+   if(!img.parentElement)return;
+   if(!alternatives){
+    const id=img.closest('[data-id]')?.dataset.id;
+    const record=id&&records.find(r=>r.id===id);
+    alternatives=record?mediaOf(record).map(p=>safeURL(p.url,true))
+     .filter(url=>url&&url!==img.getAttribute('src')).slice(0,3):[];
+   }
+   const next=alternatives.shift();
+   if(!next){img.parentElement.classList.add('broken');return;}
+   img.src=next;
+   watchImage(img,failed);
+  }
+  watchImage(img,failed);
+ });
+}
